@@ -8,6 +8,14 @@ nav_order: 5
 ---
 
   <p>
+  <figcaption><a href='https://planispherecarre.org/'>Le planisphère carré.</a> 
+Association Nuées, 2026.</figcaption>
+  <img src="/assets/img/planispherecarre.png"
+    class="img-fluid rounded z-depth-1" loading="lazy"
+    alt="Le planisphère carré. Association Nuées, 2026.">
+  </p>
+
+  <p>
   <figcaption><a href='https://vimeo.com/1127173552/95aacdb0a6?fl=pl&fe=ti'>Ceci n'est pas une table.</a> 
 Festival Paris Science, Evènement Symbiose, 2025.</figcaption>
   <img src="/assets/img/symbiose.png"
