@@ -32,11 +32,8 @@ Paris, France, 2024.</figcaption>
   </p>
 
   <p>
-  <figcaption><a href='https://www.youtube.com/watch?v=No7AIZm175k'>L'interaction et l'évolution entre le genre grammatical et le genre socioculturel.</a> 
-Symposium of Gender Equity Movement, L'Institut du Cerveau, Paris, France, 2024.</figcaption>
-  <img src="/assets/img/cerveau.png"
-    class="img-fluid rounded z-depth-1" loading="lazy"
-    alt="L'interaction et l'évolution entre le genre grammatical et le genre socioculturel. L'Institut du Cerveau, Paris, France, 2024.">
+  <figcaption>L'interaction et l'évolution entre le genre grammatical et le genre socioculturel. Présentation invitée au Symposium du Gender Equity Movement, L'Institut du Cerveau, Paris, France, 2024.</figcaption> 
+  <iframe style="width:100%; max-width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/No7AIZm175k?si=OUiUB2S0E3WY0RBZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </p>
 
   <p>
