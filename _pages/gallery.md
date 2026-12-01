@@ -32,6 +32,14 @@ Paris, France, 2024.</figcaption>
   </p>
 
   <p>
+  <figcaption><a href='https://www.youtube.com/watch?v=No7AIZm175k'>L'interaction et l'évolution entre le genre grammatical et le genre socioculturel.</a> 
+Symposium of Gender Equity Movement, L'Institut du Cerveau, Paris, France, 2024.</figcaption>
+  <img src="/assets/img/cerveau.png"
+    class="img-fluid rounded z-depth-1" loading="lazy"
+    alt="L'interaction et l'évolution entre le genre grammatical et le genre socioculturel. L'Institut du Cerveau, Paris, France, 2024.">
+  </p>
+
+  <p>
   <figcaption><a href='https://www.youtube.com/watch?v=jYFTR6wfyq4'>Le genre sous toutes ses formes.</a> 
 Musée de l'Homme, Paris, France, 2024.</figcaption>
   <img src="/assets/img/traces.png"
